@@ -1,0 +1,6 @@
+{
+  "name": "Ch7al - Moroccan Price Tracker",
+  "description": "A modern community-driven app for sharing and tracking store prices (Hanout) across Morocco. Save money through collective intelligence.",
+  "requestFramePermissions": ["geolocation", "camera"],
+  "majorCapabilities": []
+}
